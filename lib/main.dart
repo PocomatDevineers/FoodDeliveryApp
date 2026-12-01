@@ -4,7 +4,6 @@ import 'package:momo_on_clouds/pages/registerPage.dart';
 import 'package:momo_on_clouds/pages/adminLog.dart';
 
 
- 
 void main() => runApp(const MomoApp());
  
 class MomoApp extends StatelessWidget {
