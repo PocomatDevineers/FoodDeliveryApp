@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'adminDashboard.dart';
 import 'adminOrder.dart';
+import 'adminMenu.dart';
 
 const Color _kBg = Color(0xFFFAF3E8);
 const Color _kRed = Color(0xFFC8101A);
@@ -228,7 +229,6 @@ class _TablesPageState extends State<TablesPage> {
       [Icons.receipt_long_outlined, 'Orders'],
       [Icons.table_restaurant, 'Tables'],
       [Icons.menu_book_outlined, 'Menu'],
-      [Icons.settings_outlined, 'Settings'],
     ];
 
     return Container(
@@ -288,22 +288,14 @@ class _TablesPageState extends State<TablesPage> {
                         ),
                       );
                     }
-                    // else if (i == 3) {
-                    //   Navigator.pushReplacement(
-                    //     context,
-                    //     MaterialPageRoute(
-                    //       builder: (context) => const MenuPage(),
-                    //     ),
-                    //   );
-                    // }
-                    // else if (i == 4) {
-                    //   Navigator.pushReplacement(
-                    //     context,
-                    //     MaterialPageRoute(
-                    //       builder: (context) => const SettingsPage(),
-                    //     ),
-                    //   );
-                    // }
+                    else if (i == 3) {
+                      Navigator.pushReplacement(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const AdminMenuPage(),
+                        ),
+                      );
+                    }
                   },
                   child: Container(
                     padding: EdgeInsets.symmetric(vertical: w * 0.012),
